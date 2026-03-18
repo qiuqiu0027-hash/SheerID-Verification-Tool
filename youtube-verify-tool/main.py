@@ -433,7 +433,7 @@ UNIVERSITIES = [
         "domain": "su.edu.ph",
         "weight": 79,
     },
-    # =========== USA - HIGH PRIORITY (10 schools) ===========
+    # =========== USA - HIGH PRIORITY (30 schools) ===========
     {
         "id": 2565,
         "name": "Pennsylvania State University-Main Campus",
@@ -474,6 +474,26 @@ UNIVERSITIES = [
         "domain": "cmu.edu",
         "weight": 90,
     },
+    {"id": 1953, "name": "Massachusetts Institute of Technology", "domain": "mit.edu", "weight": 95},
+    {"id": 3113, "name": "Stanford University", "domain": "stanford.edu", "weight": 95},
+    {"id": 1426, "name": "Harvard University", "domain": "harvard.edu", "weight": 92},
+    {"id": 698, "name": "Columbia University", "domain": "columbia.edu", "weight": 92},
+    {"id": 2506, "name": "Ohio State University", "domain": "osu.edu", "weight": 88},
+    {"id": 751, "name": "Cornell University", "domain": "cornell.edu", "weight": 90},
+    {"id": 2420, "name": "Northwestern University", "domain": "northwestern.edu", "weight": 88},
+    {"id": 2700, "name": "Purdue University", "domain": "purdue.edu", "weight": 89},
+    {"id": 3761, "name": "University of Washington", "domain": "uw.edu", "weight": 90},
+    {"id": 3535, "name": "University of Illinois at Urbana-Champaign", "domain": "illinois.edu", "weight": 91},
+    {"id": 3722, "name": "University of Virginia-Main Campus", "domain": "virginia.edu", "weight": 89},
+    {"id": 3790, "name": "Vanderbilt University", "domain": "vanderbilt.edu", "weight": 87},
+    {"id": 2028, "name": "Michigan State University", "domain": "msu.edu", "weight": 87},
+    {"id": 3253, "name": "Texas A & M University-College Station", "domain": "tamu.edu", "weight": 88},
+    {"id": 3770, "name": "University of Wisconsin-Madison", "domain": "wisc.edu", "weight": 88},
+    {"id": 519, "name": "Boston University", "domain": "bu.edu", "weight": 86},
+    {"id": 3562, "name": "University of Maryland", "domain": "umd.edu", "weight": 87},
+    {"id": 2746, "name": "Rutgers University-New Brunswick", "domain": "rutgers.edu", "weight": 86},
+    {"id": 1219, "name": "Florida State University", "domain": "fsu.edu", "weight": 86},
+    {"id": 3531, "name": "University of Georgia", "domain": "uga.edu", "weight": 86},
     # =========== JAPAN - SUPPORTED (5 schools) ===========
     {
         "id": 354085,

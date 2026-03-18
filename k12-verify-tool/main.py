@@ -246,6 +246,13 @@ K12_SCHOOLS = [
         "city": "Exeter, NH",
         "weight": 75,
     },
+    {"id": 185870, "name": "Shorecrest Preparatory School", "city": "Saint Petersburg, FL", "weight": 76},
+    {"id": 183106, "name": "Trinity Preparatory School", "city": "Winter Park, FL", "weight": 76},
+    {"id": 269977, "name": "Seattle Preparatory School", "city": "Seattle, WA", "weight": 75},
+    {"id": 156050, "name": "Fordham Preparatory School", "city": "Bronx, NY", "weight": 76},
+    {"id": 154979, "name": "Rutgers Preparatory School", "city": "Somerset, NJ", "weight": 75},
+    {"id": 165101, "name": "Scranton Preparatory School", "city": "Scranton, PA", "weight": 74},
+    {"id": 254919, "name": "Flintridge Preparatory School", "city": "La Canada Flintridge, CA", "weight": 75},
     # Top 50 US - Verified
     {
         "id": 202063,
@@ -283,6 +290,15 @@ K12_SCHOOLS = [
         "city": "Aurora, IL",
         "weight": 92,
     },
+    {"id": 184605, "name": "School For Advanced Studies South", "city": "Miami, FL", "weight": 90},
+    {"id": 184166, "name": "School For Advanced Studies Wolfson", "city": "Miami, FL", "weight": 88},
+    {"id": 235104, "name": "School of Science and Engineering", "city": "Dallas, TX", "weight": 88},
+    {"id": 3512649, "name": "International Academy - Okma Campus", "city": "Bloomfield Hills, MI", "weight": 86},
+    {"id": 184494, "name": "School For Advanced Studies North", "city": "Miami, FL", "weight": 85},
+    {"id": 258837, "name": "University High School", "city": "Irvine, CA", "weight": 86},
+    {"id": 261649, "name": "University High", "city": "Fresno, CA", "weight": 85},
+    {"id": 3539908, "name": "Canyon Crest Academy", "city": "San Diego, CA", "weight": 84},
+    {"id": 144825, "name": "Maine School of Science and Mathematics", "city": "Limestone, ME", "weight": 83},
     # Westlake & Bellevue
     {
         "id": 242400,
@@ -302,6 +318,83 @@ K12_SCHOOLS = [
         "city": "Bellevue, WA",
         "weight": 78,
     },
+    {"id": 255557, "name": "Westlake High School CA", "city": "Westlake Village, CA", "weight": 78},
+    {"id": 269544, "name": "Newport Senior High School", "city": "Bellevue, WA", "weight": 76},
+    {"id": 269532, "name": "Sammamish Senior High School", "city": "Bellevue, WA", "weight": 75},
+    # Northeast Elite High Schools
+    {"id": 3490752, "name": "Boston Latin School", "city": "Boston, MA", "weight": 90},
+    {"id": 146054, "name": "Boston Latin Academy", "city": "Dorchester, MA", "weight": 85},
+    {"id": 156590, "name": "Scarsdale Senior High School", "city": "Scarsdale, NY", "weight": 82},
+    {"id": 156404, "name": "Horace Greeley High School", "city": "Chappaqua, NY", "weight": 80},
+    {"id": 156717, "name": "Bronxville High School", "city": "Bronxville, NY", "weight": 78},
+    {"id": 159045, "name": "Jericho Senior High School", "city": "Jericho, NY", "weight": 80},
+    {"id": 157378, "name": "Midwood High School", "city": "Brooklyn, NY", "weight": 82},
+    {"id": 155953, "name": "Bronx Latin School", "city": "Bronx, NY", "weight": 78},
+    # New Jersey Top Schools
+    {"id": 10286510, "name": "High Technology High School", "city": "Lincroft, NJ", "weight": 88},
+    {"id": 3493377, "name": "Watchung Hills Regional High School", "city": "Warren, NJ", "weight": 80},
+    {"id": 153183, "name": "Ridge High School", "city": "Basking Ridge, NJ", "weight": 78},
+    {"id": 153339, "name": "Cherry Hill High East", "city": "Cherry Hill, NJ", "weight": 76},
+    {"id": 3494844, "name": "West Windsor-Plainsboro North High School", "city": "Plainsboro, NJ", "weight": 82},
+    {"id": 154658, "name": "Middlesex County Academy for Science, Mathematics and Engineering", "city": "Edison, NJ", "weight": 84},
+    {"id": 153986, "name": "Biotechnology High School", "city": "Freehold, NJ", "weight": 80},
+    {"id": 152785, "name": "Dr. Ronald E. McNair Academic High School", "city": "Jersey City, NJ", "weight": 78},
+    # Connecticut Top Schools
+    {"id": 150872, "name": "Greenwich High School", "city": "Greenwich, CT", "weight": 80},
+    {"id": 150830, "name": "Darien High School", "city": "Darien, CT", "weight": 78},
+    {"id": 150926, "name": "Ridgefield High School", "city": "Ridgefield, CT", "weight": 76},
+    {"id": 149911, "name": "Connecticut International Baccalaureate Academy", "city": "East Hartford, CT", "weight": 78},
+    # Pennsylvania Top Schools
+    {"id": 3500351, "name": "Radnor Senior High School", "city": "Wayne, PA", "weight": 78},
+    {"id": 165448, "name": "Lower Merion High School", "city": "Ardmore, PA", "weight": 80},
+    {"id": 3500763, "name": "Conestoga High School", "city": "Berwyn, PA", "weight": 78},
+    # Virginia / Maryland Top Schools
+    {"id": 170236, "name": "Fairfax High School", "city": "Fairfax, VA", "weight": 78},
+    {"id": 170340, "name": "Mclean High School", "city": "McLean, VA", "weight": 80},
+    {"id": 170339, "name": "Langley High School", "city": "McLean, VA", "weight": 80},
+    {"id": 168891, "name": "River Hill High School", "city": "Clarksville, MD", "weight": 78},
+    {"id": 168537, "name": "Poolesville High School", "city": "Poolesville, MD", "weight": 82},
+    # California Bay Area Top Schools
+    {"id": 261964, "name": "Mountain View High School", "city": "Mountain View, CA", "weight": 82},
+    {"id": 263896, "name": "Monta Vista High School", "city": "Cupertino, CA", "weight": 85},
+    {"id": 262804, "name": "Mission San Jose High School", "city": "Fremont, CA", "weight": 83},
+    {"id": 254641, "name": "Los Alamitos High School", "city": "Los Alamitos, CA", "weight": 78},
+    {"id": 254889, "name": "Arcadia High School", "city": "Arcadia, CA", "weight": 80},
+    {"id": 3539135, "name": "Da Vinci Science", "city": "El Segundo, CA", "weight": 78},
+    # Texas Top Schools
+    {"id": 233592, "name": "Coppell High School", "city": "Coppell, TX", "weight": 80},
+    {"id": 3530622, "name": "Plano Senior High School", "city": "Plano, TX", "weight": 82},
+    {"id": 233499, "name": "Allen High School", "city": "Allen, TX", "weight": 78},
+    {"id": 233739, "name": "Frisco High School", "city": "Frisco, TX", "weight": 78},
+    {"id": 237756, "name": "Carnegie Vanguard High School", "city": "Houston, TX", "weight": 82},
+    {"id": 236855, "name": "High School for the Performing and Visual Arts", "city": "Houston, TX", "weight": 80},
+    {"id": 244855, "name": "South Texas ISD Science Academy", "city": "Mercedes, TX", "weight": 82},
+    # Illinois Top Schools
+    {"id": 217142, "name": "New Trier Township H S Winnetka", "city": "Winnetka, IL", "weight": 85},
+    {"id": 218674, "name": "Hinsdale Central High School", "city": "Hinsdale, IL", "weight": 82},
+    {"id": 218773, "name": "Naperville Central High School", "city": "Naperville, IL", "weight": 80},
+    {"id": 216540, "name": "Barrington High School", "city": "Barrington, IL", "weight": 78},
+    # Other Notable Magnet Schools
+    {"id": 189685, "name": "Central Magnet School", "city": "Murfreesboro, TN", "weight": 78},
+    {"id": 250255, "name": "Tucson Magnet High School", "city": "Tucson, AZ", "weight": 76},
+    {"id": 177339, "name": "Academic Magnet High School", "city": "North Charleston, SC", "weight": 82},
+    {"id": 174308, "name": "Garner Magnet High School", "city": "Garner, NC", "weight": 76},
+    # Additional Charter Schools
+    {"id": 3537336, "name": "BASIS Peoria", "city": "Peoria, AZ", "weight": 80},
+    {"id": 3537729, "name": "BASIS Flagstaff", "city": "Flagstaff, AZ", "weight": 78},
+    {"id": 3536926, "name": "BASIS Oro Valley", "city": "Oro Valley, AZ", "weight": 80},
+    {"id": 3536842, "name": "BASIS Ahwatukee", "city": "Phoenix, AZ", "weight": 78},
+    {"id": 3533001, "name": "BASIS San Antonio - Shavano Campus", "city": "San Antonio, TX", "weight": 78},
+    {"id": 3493517, "name": "KIPP New Jersey Schools", "city": "Newark, NJ", "weight": 76},
+    {"id": 3500589, "name": "KIPP Philadelphia Public Schools", "city": "Philadelphia, PA", "weight": 75},
+    {"id": 3508555, "name": "KIPP Columbus", "city": "Columbus, OH", "weight": 74},
+    # Early College High Schools
+    {"id": 235022, "name": "Early College High School Dallas", "city": "Dallas, TX", "weight": 78},
+    {"id": 179760, "name": "Early College High School at Carver", "city": "Atlanta, GA", "weight": 76},
+    {"id": 174145, "name": "Early College at Guilford", "city": "Greensboro, NC", "weight": 75},
+    # Massachusetts Top Schools
+    {"id": 146777, "name": "Weston High School", "city": "Weston, MA", "weight": 78},
+    {"id": 145511, "name": "Lowell High School", "city": "Lowell, MA", "weight": 76},
 ]
 
 
