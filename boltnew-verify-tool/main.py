@@ -63,7 +63,7 @@ SHEERID_BASE_URL = "https://services.sheerid.com"
 # Universities with weights (teacher verification uses these)
 # Bolt.new teacher discount is available globally
 UNIVERSITIES = [
-    # USA - High Priority
+    # USA - High Priority (40 schools)
     {
         "id": 2565,
         "name": "Pennsylvania State University-Main Campus",
@@ -119,6 +119,31 @@ UNIVERSITIES = [
         "weight": 88,
     },
     {"id": 378, "name": "Arizona State University", "domain": "asu.edu", "weight": 91},
+    {"id": 590759, "name": "Yale University", "domain": "yale.edu", "weight": 90},
+    {"id": 2626, "name": "Princeton University", "domain": "princeton.edu", "weight": 90},
+    {"id": 3508, "name": "University of Chicago", "domain": "uchicago.edu", "weight": 88},
+    {"id": 943, "name": "Duke University", "domain": "duke.edu", "weight": 88},
+    {"id": 2506, "name": "Ohio State University", "domain": "osu.edu", "weight": 88},
+    {"id": 3521, "name": "University of Florida", "domain": "ufl.edu", "weight": 90},
+    {"id": 2700, "name": "Purdue University", "domain": "purdue.edu", "weight": 89},
+    {"id": 3761, "name": "University of Washington", "domain": "uw.edu", "weight": 90},
+    {"id": 3770, "name": "University of Wisconsin-Madison", "domain": "wisc.edu", "weight": 88},
+    {"id": 3562, "name": "University of Maryland", "domain": "umd.edu", "weight": 87},
+    {"id": 519, "name": "Boston University", "domain": "bu.edu", "weight": 86},
+    {"id": 3535, "name": "University of Illinois at Urbana-Champaign", "domain": "illinois.edu", "weight": 91},
+    {"id": 3722, "name": "University of Virginia-Main Campus", "domain": "virginia.edu", "weight": 89},
+    {"id": 3790, "name": "Vanderbilt University", "domain": "vanderbilt.edu", "weight": 87},
+    {"id": 1060, "name": "Emory University", "domain": "emory.edu", "weight": 86},
+    {"id": 2681, "name": "Rice University", "domain": "rice.edu", "weight": 86},
+    {"id": 3863, "name": "Washington University in St Louis", "domain": "wustl.edu", "weight": 87},
+    {"id": 1306, "name": "Georgetown University", "domain": "georgetown.edu", "weight": 86},
+    {"id": 323, "name": "Brown University", "domain": "brown.edu", "weight": 87},
+    {"id": 828, "name": "Dartmouth College", "domain": "dartmouth.edu", "weight": 86},
+    {"id": 2028, "name": "Michigan State University", "domain": "msu.edu", "weight": 87},
+    {"id": 3253, "name": "Texas A & M University-College Station", "domain": "tamu.edu", "weight": 88},
+    {"id": 2746, "name": "Rutgers University-New Brunswick", "domain": "rutgers.edu", "weight": 86},
+    {"id": 2375, "name": "Northeastern University", "domain": "northeastern.edu", "weight": 86},
+    {"id": 3510, "name": "University of Colorado Boulder", "domain": "colorado.edu", "weight": 85},
     # Canada
     {
         "id": 328355,
