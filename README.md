@@ -109,6 +109,35 @@ New `doc_generator.py` provides anti-detection for generated documents:
 
 ---
 
+## 🇺🇸 Expanding the US School Pool
+
+If you keep hitting fraud rejections or want a wider rotation, you can grow the
+list of US universities used by `one-verify-tool`, `spotify-verify-tool` and
+`youtube-verify-tool` by querying SheerID's public org-search API directly.
+
+A helper script is included for this:
+
+```bash
+# Uses the built-in curated list of ~75 well-known US schools
+python scripts/fetch_us_schools.py
+
+# Or pass a custom newline-separated list (format: Name | domain | weight)
+python scripts/fetch_us_schools.py my_schools.txt
+```
+
+The script:
+- Fetches the live `orgSearchUrl` from the program theme.
+- Resolves each school name to its real SheerID `id` (filtered by
+  `country=US` and `tags=qualifying_ps,TITLE4`, so only **eligible** schools
+  come back).
+- Writes `scripts/us_schools_fetched.json` and prints Python dict entries you
+  can paste straight into the `UNIVERSITIES` list of any tool's `main.py`.
+
+> The repo already ships 75 extra US schools merged in this way — see the
+> `# === USA - EXTENDED BATCH` block inside each tool's `main.py`.
+
+---
+
 ## 📋 Quick Start
 
 ### Prerequisites
